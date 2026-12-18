@@ -9,5 +9,6 @@ dependencies = [
     "isort>=9.0.2",
     "langchain>=1.7.0",
     "langchain-openrouter>=0.3.0",
+    "langsmith>=0.18.0",
     "python-dotenv>=1.2.4",
 ]
